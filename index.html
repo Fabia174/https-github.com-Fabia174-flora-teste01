@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FloralBot - Bach Flower Remedies</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              natural: {
+                50: '#fdfbf7',
+                100: '#f7f3e8',
+                200: '#ece4ce',
+                300: '#decfbb',
+                400: '#cbb093',
+                500: '#b89271',
+                600: '#aa7f5f',
+                700: '#8e674d',
+                800: '#755542',
+                900: '#5f4639',
+              },
+              leaf: {
+                50: '#f3f9f0',
+                100: '#e3f2dc',
+                200: '#c7e6b9',
+                300: '#9fd48d',
+                400: '#75bc5f',
+                500: '#54a03e',
+                600: '#40802d',
+                700: '#356626',
+                800: '#2e5122',
+                900: '#27431f',
+              },
+              lilac: {
+                50: '#f6f4f9',
+                100: '#ede9f3',
+                200: '#ddd5ea',
+                300: '#c5b5dc',
+                400: '#ab91cb',
+                500: '#9370b8',
+                600: '#7e56a0',
+                700: '#694584',
+                800: '#583b6d',
+                900: '#4a335a',
+              }
+            },
+            fontFamily: {
+              sans: ['Helvetica Neue', 'Arial', 'sans-serif'],
+              serif: ['Georgia', 'serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Custom Scrollbar for Chat */
+      .scrollbar-hide::-webkit-scrollbar {
+          display: none;
+      }
+      .scrollbar-hide {
+          -ms-overflow-style: none;
+          scrollbar-width: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-natural-50 text-natural-900 h-screen overflow-hidden">
+    <div id="root" class="h-full"></div>
+  </body>
+</html>
